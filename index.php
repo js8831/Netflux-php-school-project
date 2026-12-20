@@ -6,7 +6,7 @@ declare(strict_types=1);
 // Pour utiliser les sessions
 session_start();
 
-// Appel des fichiers necessaires
+// Importation des fichiers dont index a besoin pour fonctionner
 require_once 'src/Core/ControllerInterface.php';
 require_once 'src/Core/Database.php';
 require_once 'src/Core/Model.php';
@@ -22,7 +22,7 @@ require_once 'src/Service/OmdbService.php';
 // Pour recupérer un paramètre comme la superglobale $_GET
 $page = filter_input(INPUT_GET, 'page');
 
-// On enregistre un tablé en tant que valeur (tableau associatif). :: permet de cibler la classe
+// Tableau associatif :: permettant de cibler les classes
 $route = [
     'movie' => MovieCtrl::class,
     'category' => CategoryCtrl::class,

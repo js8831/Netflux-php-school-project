@@ -2,6 +2,7 @@
 class OmdbService
 {
     private string $apiKey;
+
     public function __construct()
     {
         $config = require 'config/omdb.php';
